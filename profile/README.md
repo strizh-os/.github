@@ -7,5 +7,6 @@
 Сборка ещё в работе, скачать её пока нельзя.
 
 - [Каталог](https://github.com/strizh-os/catalog): программы и облака, которые Стриж ставит одной кнопкой
+- [TG-Cloud](https://github.com/strizh-os/tg-cloud): личное облако в закрытом канале Telegram
 
 Проект не связан с Microsoft. Windows принадлежит Microsoft.
